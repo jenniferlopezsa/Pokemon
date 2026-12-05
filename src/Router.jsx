@@ -18,7 +18,7 @@ function Router() {
   ];
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/Pokemon">
       <Routes>
         <Route path="/" element={<Home />} />
 
